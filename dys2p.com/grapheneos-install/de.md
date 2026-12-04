@@ -6,11 +6,11 @@
 </nav>
 
 <div class="alert alert-primary">
-	Diese Übersetzung basiert auf dem Commit <a href="https://github.com/GrapheneOS/grapheneos.org/blob/65117f9794eba2bdf20b80a2fe5884dff8938f1e/static/install/index.html">65117f9</a> vom 2024-09-23. Falls Sie Hinweise oder Verbesserungsvorschläge haben, dann <a href="contact.html">schreiben Sie uns gerne</a> oder arbeiten Sie mit uns auf <a href="https://github.com/dys2p/websites/blob/main/dys2p.com/grapheneos-install/de.md">GitHub</a> an dieser Übersetzung.
+	Diese Übersetzung basiert auf dem Commit <a href="https://github.com/GrapheneOS/grapheneos.org/blob/0281f74926f892215c59294be0a75c473df3b19b/static/install/index.html">0281f74</a> vom 2026-10-10. Falls Sie Hinweise oder Verbesserungsvorschläge haben, dann <a href="contact.html">schreiben Sie uns gerne</a> oder arbeiten Sie mit uns auf <a href="https://github.com/dys2p/websites/blob/main/dys2p.com/grapheneos-install/de.md">GitHub</a> an dieser Übersetzung.
 </div>
 
 <!--
-Copyright © 2014-2025 GrapheneOS
+Copyright © 2014-2026 GrapheneOS
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -35,7 +35,7 @@ https://grapheneos.org/LICENSE.txt
 
 <h1 id="install">Installation</h1>
 
-GrapheneOS hat zwei offiziell unterstützte Installationsmethoden. Sie können entweder die [WebUSB-basierte Installation](https://grapheneos.org/install/web) [[deutsche Übersetzung](grapheneos-install-web.html)] verwenden, die für die meisten Benutzer empfohlen wird, oder die [Installation in der Kommandozeile](https://grapheneos.org/install/cli) [[deutsche Übersetzung](grapheneos-install-cli.html)], die für technisch versiertere Benutzer gedacht ist.
+GrapheneOS hat zwei offiziell unterstützte Installationsmethoden. Sie können entweder die [WebUSB-basierte Installation](https://grapheneos.org/install/web) [[deutsche Übersetzung](grapheneos-install-web.html)] verwenden, die für die meisten Benutzer empfohlen wird, oder die [Installation per Kommandozeile](https://grapheneos.org/install/cli) [[deutsche Übersetzung](grapheneos-install-cli.html)], die für technisch versiertere Benutzer gedacht ist.
 
 Wir empfehlen dringend, eine der offiziellen Installationsmethoden zu verwenden. Die Installationsanleitungen von Dritten sind in der Regel veraltet und enthalten oft irreführende Ratschläge und Fehler.
 
