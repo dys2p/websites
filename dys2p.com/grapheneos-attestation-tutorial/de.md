@@ -6,11 +6,11 @@
 </nav>
 
 <div class="alert alert-primary">
-	Diese Übersetzung basiert auf dem Commit <a href="https://github.com/GrapheneOS/AttestationServer/blob/d906632229042b301d86250a1087c89fcbd8f283/static/tutorial.html">d906632</a> vom 2025-10-13. Falls Sie Hinweise oder Verbesserungsvorschläge haben, dann <a href="contact.html">schreiben Sie uns gerne</a> oder arbeiten Sie mit uns auf <a href="https://github.com/dys2p/websites/blob/main/dys2p.com/grapheneos-attestation-tutorial/de.md">GitHub</a> an dieser Übersetzung.
+	Diese Übersetzung basiert auf dem Commit <a href="https://github.com/GrapheneOS/AttestationServer/blob/fe7bc7ff201a687260e0d0b94ec1d1ba9c17800e/static/tutorial.html">fe7bc7f</a> vom 2026-10-10. Falls Sie Hinweise oder Verbesserungsvorschläge haben, dann <a href="contact.html">schreiben Sie uns gerne</a> oder arbeiten Sie mit uns auf <a href="https://github.com/dys2p/websites/blob/main/dys2p.com/grapheneos-attestation-tutorial/de.md">GitHub</a> an dieser Übersetzung.
 </div>
 
 <!--
-Copyright © 2018-2025 GrapheneOS
+Copyright © 2018-2026 GrapheneOS
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -54,7 +54,7 @@ Das zu überprüfende Gerät (Auditee) muss eines der unterstützten Geräte sei
 5. Richten Sie die Kamera des Auditor-Geräts auf den QR-Code des Auditees, um die Attestierung zu lesen.
 6. Sie können das Ergebnis der Attestierung einsehen.
 
-Ein Auditor kann beliebig viele Auditee-Geräte überprüfen. Bei erfolgreichen Paarungsbestätigungen werden ein Fingerabdruck und die erste/letzte Überprüfungszeit angezeigt. Ein Auditee kann von einer beliebigen Anzahl von Auditoren verifiziert werden, aber für jede einzelne Paarung wird ein anderer Fingerabdruck angezeigt und nicht derselbe Fingerabdruck, der bei jedem Auditor für denselben Auditee angezeigt wird.
+Ein Auditor kann beliebig viele Auditee-Geräte überprüfen. Bei erfolgreichen Paarungsbestätigungen werden ein Fingerabdruck und die erste oder letzte Überprüfungszeit angezeigt. Ein Auditee kann von einer beliebigen Anzahl von Auditoren verifiziert werden, aber für jede einzelne Paarung wird ein anderer Fingerabdruck angezeigt und nicht derselbe Fingerabdruck, der bei jedem Auditor für denselben Auditee angezeigt wird.
 
 <h2 id="scheduled-remote-verification">Planmäßige Fernüberprüfung</h2>
 
