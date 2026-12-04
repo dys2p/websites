@@ -7,11 +7,11 @@
 </nav>
 
 <div class="alert alert-primary">
-	Diese Übersetzung basiert auf dem Commit <a href="https://github.com/GrapheneOS/grapheneos.org/blob/b123808694e1eb00dc2f65a375b2bef7984ed619/static/install/web.html">b123808</a> vom 2025-12-02. Falls Sie Hinweise oder Verbesserungsvorschläge haben, dann <a href="contact.html">schreiben Sie uns gerne</a> oder arbeiten Sie mit uns auf <a href="https://github.com/dys2p/websites/blob/main/dys2p.com/grapheneos-install-web/de.md">GitHub</a> an dieser Übersetzung.
+	Diese Übersetzung basiert auf dem Commit <a href="https://github.com/GrapheneOS/grapheneos.org/blob/0281f74926f892215c59294be0a75c473df3b19b/static/install/web.html">0281f74</a> vom 2026-10-10. Falls Sie Hinweise oder Verbesserungsvorschläge haben, dann <a href="contact.html">schreiben Sie uns gerne</a> oder arbeiten Sie mit uns auf <a href="https://github.com/dys2p/websites/blob/main/dys2p.com/grapheneos-install-web/de.md">GitHub</a> an dieser Übersetzung.
 </div>
 
 <!--
-Copyright © 2014-2025 GrapheneOS
+Copyright © 2014-2026 GrapheneOS
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -36,7 +36,7 @@ https://grapheneos.org/LICENSE.txt
 
 <h1 id="web-install">Web-Installationsanleitung</h1>
 
-Dies ist eine Anleitung für die WebUSB-basierte Installation von GrapheneOS und ist die empfohlene Vorgehensweise für die meisten Benutzer. Die [CLI-Installationsanleitung](https://grapheneos.org/install/cli) [[deutsche Übersetzung](grapheneos-install-cli.html)] ist die traditionellere Methode zur Installation von GrapheneOS.
+Dies ist eine Anleitung für die WebUSB-basierte Installation von GrapheneOS und ist die empfohlene Vorgehensweise für die meisten Benutzer. Die [Anleitung zur Installation per Kommandozeile](https://grapheneos.org/install/cli) [[deutsche Übersetzung](grapheneos-install-cli.html)] ist die traditionellere Methode zur Installation von GrapheneOS.
 
 Wenn Sie Probleme mit dem Installationsprozess haben, fragen Sie im [offiziellen GrapheneOS-Chat](https://grapheneos.org/contact#community) um Hilfe. Es gibt fast immer Leute, die bereit sind zu helfen. Bevor Sie um Hilfe bitten, versuchen Sie, der Anleitung selbst zu folgen und bitten Sie erst dann um Hilfe, wenn Sie selbst nicht weiterkommen.
 
@@ -107,7 +107,7 @@ Wenn Sie Probleme mit dem Installationsprozess haben, fragen Sie im [offiziellen
 
 <h2 id="prerequisites">Voraussetzungen</h2>
 
-Für den Web-Installationsprozess benötigen Sie einen Computer mit mindestens 2 GB freiem Arbeitsspeicher und 32 GB freiem Speicherplatz. Die Web-Installation kann im Gegensatz zur CLI-Installation auf einem Android-Smartphone oder -Tablet ausgeführt werden.
+Für den Web-Installationsprozess benötigen Sie einen Computer mit mindestens 2 GB freiem Arbeitsspeicher und 32 GB freiem Speicherplatz. Die Web-Installation kann im Gegensatz zur Installation per Kommandozeile auf einem Android-Smartphone oder -Tablet ausgeführt werden.
 
 Sie benötigen ein USB-Kabel, um das Gerät an einem Computer anzuschließen, der die Installation durchführt. Verwenden Sie nach Möglichkeit das hochwertige, standardkonforme USB-C-Kabel, das dem Gerät beiliegt. Wenn Ihr Computer keine USB-C-Anschlüsse hat, benötigen Sie ein hochwertiges USB-C-zu-USB-A-Kabel. Sie sollten vermeiden, einen USB-Hub zu verwenden, wie z. B. an der Vorderseite eines Desktop-Computergehäuses. Schließen Sie das Kabel direkt an einen rückwärtigen Anschluss eines Desktops oder an die Anschlüsse eines Laptops an. Viele weit verbreitete USB-Kabel und -Hubs sind kaputt und die häufigste Ursache für Probleme bei der Installation von GrapheneOS.
 
@@ -131,10 +131,10 @@ Offiziell unterstützte Betriebssysteme für die Web-Installationsmethode:
 * Linux Mint Debian Edition 6 (nutzen Sie die Anweisungen für Debian 12)
 * ChromeOS
 * GrapheneOS
-* Android 13 mit Play Protect-Zertifizierung
 * Android 14 mit Play Protect-Zertifizierung
 * Android 15 mit Play Protect-Zertifizierung
 * Android 16 mit Play Protect-Zertifizierung
+* Android 17 mit Play Protect-Zertifizierung
 
 Auch ältere, nicht mehr weiterentwickelte Versionen dieser Betriebssysteme lassen sich einsetzen, allerdings erhalten sie keinen offiziellen Support.
 
@@ -200,13 +200,13 @@ Dieser Schritt ist erst abgeschlossen, wenn Ihr Gerät ein rotes Warndreieck und
 
 Verbinden Sie das Gerät mit dem Computer. Unter Linux müssen Sie das erneut tun, falls Sie die udev-Regeln beim Anschließen des Gerätes noch nicht eingerichtet hatten.
 
-Die aktuellen Windows-Versionen 10 und 11 enthalten einen generischen Treiber, der für fastboot geeignet ist, und erfordern nicht mehr die Installation eines Treibers für die Installation auf dem Pixel 4a (5G) oder neuer. Für die Installation auf älteren Pixel der 4. Generation ist ein Treiber immer noch notwendig, da der generischen Treiber nicht mit fastbootd umgehen kann. Ältere Windows-Versionen benötigen den Treiber auch für nicht-veraltete Pixel-Geräte. Sie können den Treiber über Windows Update beziehen, das ihn als optionales Update erkennt, wenn das Gerät in die Bootloader-Schnittstelle gebootet und mit dem Computer verbunden wird. Öffnen Sie Windows Update, führen Sie eine Prüfung auf Updates durch und öffnen Sie dann „Optionale Updates anzeigen“. Installieren Sie den Treiber für die Android-Bootloader-Schnittstelle als optionales Update, das aufgrund der USB-ID-Überschneidung als „LeMobile Android Device“ angezeigt wird. Ein alternativer Weg, die Windows Fastboot-Treiber zu beziehen, besteht darin, den [neuesten Treiber für Pixels](https://developer.android.com/studio/run/win-usb) von Google herunterzuladen und ihn dann [manuell über den Windows-Geräte-Manager zu installieren](https://developer.android.com/studio/run/oem-usb#InstallingDriver).
+Die aktuellen Windows-Versionen 10 und 11 enthalten einen generischen Treiber, der für fastboot geeignet ist, und erfordern nicht mehr die Installation eines Treibers für die Installation auf dem Pixel 4a (5G) oder neuer. Ältere Windows-Versionen benötigen den Treiber auch für nicht veraltete Pixel-Geräte. Sie können den Treiber über Windows Update beziehen, das ihn als optionales Update erkennt, wenn das Gerät in die Bootloader-Schnittstelle gebootet und mit dem Computer verbunden wird. Öffnen Sie Windows Update, führen Sie eine Prüfung auf Updates durch und öffnen Sie dann „Optionale Updates anzeigen“. Installieren Sie den Treiber für die Android-Bootloader-Schnittstelle als optionales Update, das aufgrund der USB-ID-Überschneidung als „LeMobile Android Device“ angezeigt wird. Ein alternativer Weg, die Windows Fastboot-Treiber zu beziehen, besteht darin, den [neuesten Treiber für Pixels](https://developer.android.com/studio/run/win-usb) von Google herunterzuladen und ihn dann [manuell über den Windows-Geräte-Manager zu installieren](https://developer.android.com/studio/run/oem-usb#InstallingDriver).
 
 Trennen Sie das Pixel-Tablet vom Ladedock mit Lautsprecher, bevor Sie fortfahren. Das Ladedock verwendet USB zum Aufladen und für die Audioausgabe, aber das Tablet bietet keine Unterstützung für die gleichzeitige Verwendung des Ladedock und des USB-Anschlusses.
 
 <h2 id="unlocking-the-bootloader">Den Bootloader entsperren</h2>
 
-Entsperren Sie den Bootloader, damit Sie das Betriebssystem und die Firmware flashen können:
+Klicken Sie auf die Schaltfläche unten, um den Bootloader zu entsperren, wodurch das Flashen des Betriebssystems und der Firmware ermöglicht wird:
 
 Drücken Sie im Web-Installer unter [Unlocking the bootloader](https://grapheneos.org/install/web#unlocking-the-bootloader) die Schaltfläche <kbd>Unlock bootloader</kbd>.
 
@@ -228,7 +228,7 @@ Warten Sie, bis der Flashvorgang abgeschlossen ist. Das Flashen der Firmware, de
 
 <h2 id="locking-the-bootloader">Den Bootloader sperren</h2>
 
-Das Sperren des Bootloaders ist wichtig, da es einen vollständig verifizierten Bootvorgang ermöglicht. Es verhindert auch die Verwendung von fastboot zum Flashen, Formatieren oder Löschen von Partitionen. Ein verifizierter Bootvorgang erkennt Änderungen an den Betriebssystempartitionen und verhindert das Lesen von veränderten oder beschädigten Daten. Wenn Änderungen erkannt werden, wird mit Hilfe von Fehlerkorrekturdaten versucht, die ursprünglichen Daten zu erhalten, die dann erneut verifiziert werden, was das verifizierte Booten gegen nicht-bösartige Datenveränderungen abhärtet.
+Das Sperren des Bootloaders ist wichtig, da es einen vollständig verifizierten Bootvorgang ermöglicht. Es verhindert auch die Verwendung von fastboot zum Flashen, Formatieren oder Löschen von Partitionen. Ein verifizierter Bootvorgang erkennt Änderungen an den Betriebssystempartitionen und verhindert das Lesen von veränderten oder beschädigten Daten. Wenn Änderungen erkannt werden, wird mit Hilfe von Fehlerkorrekturdaten versucht, die ursprünglichen Daten zu erhalten, die dann erneut verifiziert werden, was das verifizierte Booten gegen nicht bösartige Datenveränderungen abhärtet.
 
 Während sich das Gerät im Bootloader-Modus befindet, setzen Sie es auf „locked“:
 
@@ -258,8 +258,9 @@ Die letzte Bootphase der Firmware vor dem Betriebssystem ist für die Verifizier
 
 <h4 id="verified-boot-key-hash">Hash des öffentlichen Verified-Boot-Schlüssels</h4>
 
-Beim Laden eines alternativen Betriebssystems zeigt das Gerät beim Booten einen gelben Hinweis mit der ID des alternativen Betriebssystems an, die auf dem SHA256-Hashwert des öffentlichen Verified-Boot-Schlüssels basiert. Bei Pixels der 4. und 5. Generation werden nur die ersten 32 Bits des Hashwerts angezeigt, sodass Sie diesen Ansatz nicht verwenden können. Bei Pixels ab der 6. Generation wird der vollständige Hashwert angezeigt, den Sie mit dem offiziellen, von GrapheneOS verifizierten Boot-Key-Hashwert vergleichen können:
+Beim Laden eines alternativen Betriebssystems zeigt das Gerät beim Booten einen gelben Hinweis mit der ID des alternativen Betriebssystems an, die auf dem SHA256-Hashwert des öffentlichen Verified-Boot-Schlüssels basiert. Bei Pixels der 4. und 5. Generation werden nur die ersten 32 Bit des Hashwerts angezeigt, sodass Sie diesen Ansatz nicht verwenden können. Bei Pixels ab der 6. Generation wird der vollständige Hashwert angezeigt, den Sie mit dem offiziellen, von GrapheneOS verifizierten Boot-Key-Hashwert vergleichen können:
 
+* Pixel 10a: `d8f879d10419eddc9fcda6280718be763f6bf12299e1f72df3ea8ad8a8eb7f80`
 * Pixel 10 Pro Fold: `55a2d44103e56d5ec65496399c417987ba77730e6488fc60ba058d09fc3caee3`
 * Pixel 10 Pro XL: `141d7fc32af7958a416f2661b37cf6f27bfb376fb5ce616aeaa27a82c7a04f74`
 * Pixel 10 Pro: `4e8ee8f717754052198ca6d2d3aaa232e2461b4293c0d6f297e519cc778de093`
@@ -301,6 +302,6 @@ Bitte schauen Sie sich das [Benutzerhandbuch](https://grapheneos.org/usage) und 
 
 Die Installation des Stock-Betriebssystems mittels Factory Images ist derselbe Prozess wie oben beschrieben. Vor dem Flashen und Sperren gibt es jedoch einen zusätzlichen Schritt, um das Gerät vollständig in einen sauberen Werkszustand zurückzusetzen.
 
-Die GrapheneOS Factory Images flashen einen nicht-standardmäßigen Android-Verified-Boot-Schlüssel, der gelöscht werden muss, um das Gerät vollständig in den Werkszustand zurückzuversetzen. Bevor Sie die Factory Images flashen, sollten Sie das Gerät in den Fastboot-Modus booten und sicherstellen, dass der Bootloader entsperrt ist. Löschen Sie dann den benutzerdefinierten Android-Verified-Boot-Schlüssel, um ihm nicht länger zu vertrauen:
+Die GrapheneOS Factory Images flashen einen nicht standardmäßigen Android-Verified-Boot-Schlüssel, der gelöscht werden muss, um das Gerät vollständig in den Werkszustand zurückzuversetzen. Bevor Sie die Factory Images flashen, sollten Sie das Gerät in den Fastboot-Modus booten und sicherstellen, dass der Bootloader entsperrt ist. Löschen Sie dann den benutzerdefinierten Android-Verified-Boot-Schlüssel, um ihm nicht länger zu vertrauen:
 
 Drücken Sie im Web-Installer unter [Replacing GrapheneOS with the stock OS](https://grapheneos.org/install/web#replacing-grapheneos-with-the-stock-os) die Schaltfläche <kbd>Remove non-stock key</kbd>.
