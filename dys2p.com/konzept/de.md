@@ -1,6 +1,6 @@
 # Konzept
 
-Wir verstehen dieses Konzept als einen Vorschlag, den wir [selbst anteilig umsetzen](https://proxysto.re). Unsere Testphase läuft seit August 2020. Diese Blaupause ist offen für Verbesserungsvorschläge – wir sind an einem freien und offenen [Austausch](https://proxysto.re/contact.html) interessiert.
+Wir verstehen dieses Konzept als einen Vorschlag, den wir [selbst anteilig umsetzen](https://proxystore.de). Unsere Testphase läuft seit August 2020. Diese Blaupause ist offen für Verbesserungsvorschläge – wir sind an einem freien und offenen [Austausch](https://proxystore.de/de/contact.html) interessiert.
 
 Die Angriffe von Firmen und Staaten auf die Privatsphäre dauern seit vielen Jahren an und entwickeln sich immer weiter. Auch kleinere Erfolge, etwa eine größere Verbreitung von Ende-zu-Ende-Verschlüsselung nach den Leaks von Edward Snowden, können nicht darüber hinwegtäuschen, dass wir uns in der Defensive befinden. Angriffe auf unsere Geräte und unsere Infrastruktur werden verstärkt, teils gar die Kriminalisierung von Verschlüsselung gefordert.
 
@@ -29,7 +29,7 @@ Für Personen, die keine eigenen Geräte verwenden möchten oder besitzen, sollt
 
 Wir haben ein "Tails-Terminal" eingerichtet – einen Computer ohne Festplatte, der das Betriebssystem [Tails](https://tails.net/index.de.html) von einer DVD startet. Das BIOS ist gesperrt, ungenutzte Anschlüsse deaktiviert. Wir achten darauf, stets die neueste Version von Tails zu haben, und überprüfen die Checksumme. Personen können alternativ ihr bevorzugtes System an einem freien USB-Slot booten. Monitor, Tastatur und Maus sowie eine Lampe befinden sich in einer sichtgeschützten Kabine. Dort liegt auch die Steckerleiste mit Schalter, um das Gerät bei Bedarf durch eine Unterbrechung der Stromzufuhr ausschalten zu können. Zum Schutz vor physischen Manipulationen befindet sich der Computer außerhalb der Kabine und ist vor schneller Demontage geschützt. Schrauben und ungenutzte Anschlüsse [werden versiegelt](https://mullvad.net/en/help/how-tamper-protect-laptop/) und regelmäßig kontrolliert.
 
-Empfehlenswert ist diese [Anleitung zur Nutzung des Tails-Live-Betriebssystems für sichere Kommunikation, Recherche, Bearbeitung und Veröffentlichung sensibler Dokumente](https://capulcu.noblogs.org/neue-texte/bandi/).
+Empfehlenswert ist diese [Anleitung zur Nutzung des Tails-Live-Betriebssystems für sichere Kommunikation, Recherche, Bearbeitung und Veröffentlichung sensibler Dokumente](https://web.archive.org/web/20260911211200/https://capulcu.noblogs.org/neue-texte/bandi/).
 
 ### Datenschutz durch Datenträgerzerstörung
 
@@ -49,7 +49,7 @@ Ob Einkaufszettel, Liebesbriefe, medizinische Unterlagen, Rechnungen, Kalkulatio
 
 #### Shredder für Datenträger
 
-Nicht mehr benötigte Datenträger wie Festplatten, USB-Sticks und SD-Karten mit Zufallsdaten zu überschreiben ist eine gute Sache. Diese im Anschluss physisch zu zerstören, ist eine noch bessere, denn insbesondere Flash-Speicher lassen sich oft nicht rückstandslos überschreiben. Neben der etwas aufwendigen [Möglichkeit des Einschmelzens](https://frank.geekheim.de/?p=2423) gibt es Shredder in verschiedenen Größen, wobei wir aus Platzgründen zu einem Gerät wie dem HSM Powerline HDS 150 tendieren. Wer gleichwertige oder bessere Alternativen kennt, [kann uns gerne schreiben](https://proxysto.re/contact.html).
+Nicht mehr benötigte Datenträger wie Festplatten, USB-Sticks und SD-Karten mit Zufallsdaten zu überschreiben ist eine gute Sache. Diese im Anschluss physisch zu zerstören, ist eine noch bessere, denn insbesondere Flash-Speicher lassen sich oft nicht rückstandslos überschreiben. Neben der etwas aufwendigen [Möglichkeit des Einschmelzens](https://web.archive.org/web/20251214135225/https://frank.geekheim.de/?p=2423) gibt es Shredder in verschiedenen Größen, wobei wir aus Platzgründen zu einem Gerät wie dem HSM Powerline HDS 150 tendieren. Wer gleichwertige oder bessere Alternativen kennt, [kann uns gerne schreiben](https://proxystore.de/de/contact.html).
 
 <a href="support.html">
 	<div class="alert alert-primary text-center">
@@ -59,11 +59,11 @@ Nicht mehr benötigte Datenträger wie Festplatten, USB-Sticks und SD-Karten mit
 
 ### Drucker und Kopierer
 
-Ein Drucker oder Kopiergerät kann eine datensparsame Alternative zum herkömmlichen Copyshop bieten. Modelle ohne Festplatte und ohne [Machine Identification Codes](https://dys2p.com/de/2022-09-print-scan-traces.html#machine-identification-codes) sind zu bevorzugen. Falls das Gerät Machine Identification Codes druckt, sollte darauf hingewiesen werden und [Möglichkeiten zur Unkenntlichmachung](https://web.archive.org/web/20180702093518/https://www.heise.de/newsticker/meldung/Dresdner-Forscher-ueberlisten-Tracking-Punkte-bei-Laserdruckern-4090876.html) angeboten werden. Zudem können Nutzerinnen und Nutzer dazu ermutigt werden, nach der Benutzung den Netzstecker zu ziehen, um den Inhalt des Arbeitsspeichers zu löschen.
+Ein Drucker oder Kopiergerät kann eine datensparsame Alternative zum herkömmlichen Copyshop bieten. Modelle ohne Festplatte und ohne [Machine Identification Codes](https://dys2p.com/de/2022-09-print-scan-traces.html#machine-identification-codes) sind zu bevorzugen. Falls das Gerät Machine Identification Codes druckt, sollte darauf hingewiesen werden und [Möglichkeiten zur Unkenntlichmachung](https://www.heise.de/newsticker/meldung/Dresdner-Forscher-ueberlisten-Tracking-Punkte-bei-Laserdruckern-4090876.html) angeboten werden. Zudem können Nutzerinnen und Nutzer dazu ermutigt werden, nach der Benutzung den Netzstecker zu ziehen, um den Inhalt des Arbeitsspeichers zu löschen.
 
 ### ProxyStore
 
-Um datensparsames Onlineshopping zu ermöglichen, kann ein [ProxyStore](https://proxysto.re) in einen _privacy support space_ integriert werden.
+Um datensparsames Onlineshopping zu ermöglichen, kann ein [ProxyStore](https://proxystore.de) in einen _privacy support space_ integriert werden.
 
 #### Vertrauen
 

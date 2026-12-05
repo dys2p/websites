@@ -1,6 +1,6 @@
 # Concept
 
-This concept is a proposal that we are [partially implementing by ourselves](https://proxysto.re). Our test phase has been running since August 2020. This blueprint is open to suggestions for improvement – we are interested in a free and open [exchange](https://proxysto.re/contact.html).
+This concept is a proposal that we are [partially implementing by ourselves](https://proxystore.de/en/). Our test phase has been running since August 2020. This blueprint is open to suggestions for improvement – we are interested in a free and open [exchange](https://proxystore.de/en/contact.html).
 
 Attacks on privacy by companies and governments have been going on for many years and continue to evolve. Even minor successes, such as greater adoption of end-to-end encryption following the Edward Snowden leaks, cannot hide the fact that we are on the defensive. Attacks on our devices and our infrastructure are being stepped up, and there are even calls for the criminalization of encryption.
 
@@ -46,7 +46,7 @@ Whether shopping lists, love letters, medical records, invoices, calculations or
 
 #### Shredder for storage devices
 
-It's a good thing to overwrite storage devices that are no longer needed, such as hard disks, USB sticks and SD cards, with random data. Physically destroying them afterwards is an even better one, because flash memory in particular often cannot be overwritten without leaving a residue. In addition to the somewhat costly [possibility of melting down](https://frank.geekheim.de/?p=2423), shredders are available in various sizes. For reasons of space, we tend to use a device like the HSM Powerline HDS 150. Anyone who knows equivalent or better alternatives [is welcome to contact us](https://proxysto.re/contact.html).
+It's a good thing to overwrite storage devices that are no longer needed, such as hard disks, USB sticks and SD cards, with random data. Physically destroying them afterwards is an even better one, because flash memory in particular often cannot be overwritten without leaving a residue. In addition to the somewhat costly [possibility of melting down](https://web.archive.org/web/20251214135225/https://frank.geekheim.de/?p=2423), shredders are available in various sizes. For reasons of space, we tend to use a device like the HSM Powerline HDS 150. Anyone who knows equivalent or better alternatives [is welcome to contact us](https://proxystore.de/en/contact.html).
 
 ### Printer and copier
 
@@ -54,7 +54,7 @@ A printer or a copier can provide a data-saving alternative to the traditional c
 
 ### ProxyStore
 
-To enable data-minimizing online shopping, a [ProxyStore](https://proxysto.re) can be integrated into a _privacy support space_.
+To enable data-minimizing online shopping, a [ProxyStore](https://proxystore.de/en/) can be integrated into a _privacy support space_.
 
 #### Trust
 
@@ -114,4 +114,4 @@ If, for example, goods are ordered and paid for at the Leipzig site, there are t
 
 Depending on the volume of orders, the exchange of goods between the sites could take place, for example, once a week using a dedicated transport service.
 
-By creating multiple ProxyStores, customers are able to pay cash at a local ProxyStore without having to travel far or go through elaborate procedures in different regions, and are also able to pick up the ordered goods in person. Furthermore, similar to [the Tor network](https://www.torproject.org/de/), a high number of nodes also provides a security benefit. If a node fails for some reason, it is possible to process further orders at other locations.
+By creating multiple ProxyStores, customers are able to pay cash at a local ProxyStore without having to travel far or go through elaborate procedures in different regions, and are also able to pick up the ordered goods in person. Furthermore, similar to [the Tor network](https://www.torproject.org/en/), a high number of nodes also provides a security benefit. If a node fails for some reason, it is possible to process further orders at other locations.
